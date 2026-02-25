@@ -1,0 +1,25 @@
+return {
+"abad","abadi","abang","abduksi","abjad","absen","adaptasi",
+"biologi","bakteri","bebek",
+"cahaya","citra",
+"dinamika","dimensi",
+"energi","evolusi",
+"fisika","frekuensi",
+"gravitasi",
+"hipotesis",
+"inovasi",
+"komputer",
+"logika",
+"manusia",
+"neuron",
+"optik",
+"planet",
+"robotika",
+"satelit",
+"teknologi",
+"virtual",
+"xenon",
+"yodium",
+"zoologi"
+}
+
